@@ -1,9 +1,9 @@
 {
   "mao": {
+    "version": 4,
+    "task": "TASK-0011",
     "event": "assigned",
-    "task": "TASK-0009",
-    "ts": "2026-12-11T19:25:13+07:00",
-    "version": 3
+    "ts": "2026-12-11T19:52:06+07:00"
   },
   "ren": {
     "event": "assigned",
