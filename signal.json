@@ -12,9 +12,9 @@
     "ts": "2026-12-11T07:37:11+07:00"
   },
   "trum": {
-    "version": 0,
-    "task": null,
-    "event": null,
-    "ts": null
+    "version": 1,
+    "task": "TASK-0006",
+    "event": "submitted",
+    "ts": "2026-12-11T07:45:21+07:00"
   }
 }
