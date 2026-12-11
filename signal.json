@@ -1,20 +1,20 @@
 {
   "mao": {
-    "version": 3,
-    "task": "TASK-0009",
     "event": "assigned",
-    "ts": "2026-12-11T19:25:13+07:00"
+    "task": "TASK-0009",
+    "ts": "2026-12-11T19:25:13+07:00",
+    "version": 3
   },
   "ren": {
-    "version": 3,
-    "task": "TASK-0010",
     "event": "assigned",
-    "ts": "2026-12-11T19:25:13+07:00"
+    "task": "TASK-0010",
+    "ts": "2026-12-11T19:25:13+07:00",
+    "version": 3
   },
   "trum": {
-    "version": 5,
-    "task": "TASK-0009",
     "event": "submitted",
-    "ts": "2026-12-11T19:29:28+07:00"
+    "task": "TASK-0010",
+    "ts": "2026-12-11T19:29:27+07:00",
+    "version": 5
   }
 }
