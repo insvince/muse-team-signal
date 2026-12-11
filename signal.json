@@ -1,5 +1,20 @@
 {
-  "mao":  {"version": 0, "task": null, "event": null, "ts": null},
-  "ren":  {"version": 0, "task": null, "event": null, "ts": null},
-  "trum": {"version": 0, "task": null, "event": null, "ts": null}
+  "mao": {
+    "version": 1,
+    "task": "TASK-0005",
+    "event": "assigned",
+    "ts": "2026-12-11T07:37:11+07:00"
+  },
+  "ren": {
+    "version": 1,
+    "task": "TASK-0006",
+    "event": "assigned",
+    "ts": "2026-12-11T07:37:11+07:00"
+  },
+  "trum": {
+    "version": 0,
+    "task": null,
+    "event": null,
+    "ts": null
+  }
 }
